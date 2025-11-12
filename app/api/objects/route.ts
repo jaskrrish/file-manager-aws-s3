@@ -3,8 +3,8 @@ import { S3Client, ListObjectsV2Command } from "@aws-sdk/client-s3"
 
 const client = new S3Client({
     credentials: {
-        accessKeyId: process.env.AWS_ACCESS_KEY as string,
-        secretAccessKey: process.env.AWS_SECRET_KEY as string,
+        accessKeyId: process.env.NEXT_AWS_ACCESS_KEY as string,
+        secretAccessKey: process.env.NEXT_AWS_SECRET_KEY as string,
     },
     region: 'eu-north-1' 
 })
